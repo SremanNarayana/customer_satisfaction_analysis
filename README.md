@@ -20,7 +20,6 @@ cafe_satisfaction_mvp/
 ├── utils/
 ├── models/
 ├── outputs/
-├── Dockerfile
 └── requirements.txt
 ```
 
@@ -162,11 +161,4 @@ For more FPS, increase `frame_skip`, increase `emotion_interval_frames`, use a s
 - Use separate worker processes for video ingestion, inference, analytics, and dashboard.
 - On AWS, deploy the dashboard/API on ECS or EC2, store aggregates in RDS/PostgreSQL, and use S3 only for approved retention-limited artifacts.
 
-## Docker
-
-```bash
-docker build -t cafe-satisfaction-mvp .
-docker run --rm -p 8501:8501 -p 8000:8000 cafe-satisfaction-mvp
-```
-
-For webcam access in Docker, extra host-specific camera flags are required.
+xtra host-specific camera flags are required.
